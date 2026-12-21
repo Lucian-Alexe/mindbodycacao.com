@@ -11,7 +11,6 @@ description: "Psychologist in Mexico City: Personalized Therapy including EMDR, 
     <div class="inside-container">
     <h1 class="text-center mb-2 mb-md-5">Therapy That Moves You. <strong>Literally</strong></h1>
     <p class="text-center mt-4">Real transformation takes more than understanding your story in your mind, it invites the body into the healing journey. Through <strong>EMDR</strong>, <strong>Brainspotting</strong>, and <strong>integrative somatic approaches</strong>, we honor the connection between mind and body so you can process trauma and safely return to your true self.</p>
-    <p class="text-center mt-4">For the month of november, available only remote, in Spanish or English.</p>
       <div class="text-center my-5">
       <a class="hero-button text-center" href="https://calendar.app.google/EfMBz7Kf5Y22KVur7" target="_blank" data-simple-event="book_session"  rel="nofollow">Book a session <i class="bi bi-arrow-right-circle"></i></a>
       <a href="/contact" class="whatsapp-link" data-simple-event="call_whatsapp" > 
